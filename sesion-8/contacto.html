@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="Juan Tamboleo">
+<meta name="description" content="Página web sobre Nacidos de la Bruma">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nacidos de la Bruma</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+        <header class="cabecera">
+            <div class="contenedor">
+                <div class="superior">
+                    <div>
+                        <h1>Nacidos de la Bruma</h1>
+                        <p>Una página hecha desde la lectura y sin spoilers</p>
+                    </div>
+                    <div class="acciones"><button id="modoBtn" class="boton-secundario">Cambiar a modo oscuro</button></div>
+                </div>
+                <nav class="menu">
+        <a href="index.html">Inicio</a>
+<a href="personajes.html">Personajes</a>
+<a href="mundo.html">Mundo</a>
+<a href="contacto.html">Contacto</a>
+                </nav>
+            </div>
+        </header>
+<main class="contenedor">
+    <section class="bloque">
+        <h2>Formulario de opinión</h2>
+        <p>En esta página he añadido un formulario para que otra persona pueda decir qué parte le llama más la atención del libro.</p>
+        <form id="formularioOpinion">
+            <div>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div>
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" name="correo" required>
+            </div>
+            <div>
+                <label for="personaje">Personaje que más te interesa</label>
+                <select id="personaje" name="personaje">
+                    <option>Vin</option>
+                    <option>Kelsier</option>
+                    <option>Sazed</option>
+                    <option>Elend</option>
+                </select>
+            </div>
+            <div>
+                <label for="motivo">Lo que más te atrae</label>
+                <select id="motivo" name="motivo">
+                    <option>La ambientación</option>
+                    <option>La magia</option>
+                    <option>Los personajes</option>
+                    <option>El misterio</option>
+                </select>
+            </div>
+            <div>
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe una opinión sin spoilers"></textarea>
+            </div>
+            <button type="submit">Enviar</button>
+        </form>
+        <div id="respuestaForm"></div>
+    </section>
+</main>
+<footer>
+    <p>Página creada por Juan Tamboleo</p>
+</footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

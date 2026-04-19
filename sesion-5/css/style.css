@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2efe8;
+    color: #1f1b18;
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.contenedor {
+    width: 88%;
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.cabecera {
+    background: linear-gradient(180deg, #2d2522, #3c2f29);
+    color: white;
+    padding: 28px 0;
+}
+
+.cabecera h1 {
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+.menu {
+    margin-top: 14px;
+}
+
+.menu a {
+    color: #f4d9a5;
+    text-decoration: none;
+    margin-right: 18px;
+    font-weight: bold;
+}
+
+main {
+    padding: 28px 0;
+    width: 90%;
+    max-width: 980px;
+    margin: 0 auto;
+    flex: 1;
+}
+
+.bloque {
+    background-color: white;
+    margin-bottom: 24px;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.portada {
+    width: 240px;
+    max-width: 100%;
+    display: block;
+    margin: 16px auto;
+    border-radius: 10px;
+}
+
+.tarjetas {
+    display: block;
+}
+
+.tarjeta {
+    background-color: #fff8ef;
+    border-left: 5px solid #a56b2a;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #2a2320;
+    color: white;
+    text-align: center;
+    padding: 14px 0;
+}

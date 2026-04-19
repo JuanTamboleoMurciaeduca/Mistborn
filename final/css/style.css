@@ -1,0 +1,247 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2efe8;
+    color: #1f1b18;
+    line-height: 1.7;
+    transition: background-color 0.3s, color 0.3s;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body.oscuro {
+    background-color: #141210;
+    color: #f1ece4;
+}
+
+body.oscuro .bloque {
+    background-color: #221d19;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+body.oscuro .tarjeta {
+    background-color: #2c241f;
+    border-left-color: #d19b55;
+}
+
+body.oscuro input,
+body.oscuro select,
+body.oscuro textarea {
+    background-color: #1c1714;
+    color: #f1ece4;
+    border-color: #6c5746;
+}
+
+body.oscuro .menu a {
+    color: #ffd48a;
+}
+
+body.oscuro .boton-secundario {
+    background-color: #c58a43;
+    color: #111;
+}
+
+.contenedor {
+    width: 88%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.cabecera {
+    background: linear-gradient(180deg, #2d2522, #3c2f29);
+    color: white;
+    padding: 28px 0;
+}
+
+.superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu {
+    margin-top: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.menu a {
+    color: #f4d9a5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.acciones {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+main {
+    padding: 28px 0;
+    width: 90%;
+    max-width: 980px;
+    margin: 0 auto;
+    flex: 1;
+}
+
+.bloque {
+    background-color: white;
+    margin-bottom: 24px;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.doble {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: center;
+}
+
+.doble .texto {
+    flex: 2;
+    min-width: 260px;
+}
+
+.doble .imagen {
+    flex: 1;
+    min-width: 220px;
+}
+
+.portada {
+    width: 100%;
+    max-width: 270px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+}
+
+.tarjeta {
+    background-color: #fff8ef;
+    border-left: 5px solid #a56b2a;
+    padding: 16px;
+    border-radius: 10px;
+    flex: 1 1 220px;
+}
+
+.oculto {
+    display: none;
+}
+
+form {
+    display: grid;
+    gap: 18px;
+    max-width: 700px;
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+input,
+select,
+textarea,
+button {
+    font: inherit;
+    padding: 12px;
+    border: 1px solid #b9a896;
+    border-radius: 8px;
+    width: 100%;
+    background-color: white;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+button {
+    background-color: #7b4d1d;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+.boton-secundario {
+    background-color: #ead5b0;
+    color: #2b201a;
+}
+
+button[type="submit"] {
+    font: inherit;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: #7b4d1d;
+    color: white;
+    cursor: pointer;
+    width: 100%;
+    max-width: 220px;
+}
+
+button[type="submit"]:hover {
+    background-color: #6a4117;
+}
+
+#respuestaForm {
+    margin-top: 18px;
+    padding: 14px;
+    border-radius: 10px;
+    background-color: #ede3d2;
+}
+
+body.oscuro #respuestaForm {
+    background-color: #312823;
+}
+
+footer {
+    background-color: #2a2320;
+    color: white;
+    text-align: center;
+    padding: 14px 0;
+}
+
+@media (max-width: 700px) {
+    .superior {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+.hero-frase {
+    font-size: 1.1rem;
+    color: #6d5846;
+}
+
+body.oscuro .hero-frase {
+    color: #d9c2ab;
+}
+
+.lista-simple {
+    display: grid;
+    gap: 8px;
+    padding-left: 20px;
+}
+
+.cierre {
+    text-align: center;
+}
